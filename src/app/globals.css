@@ -1,8 +1,8 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700;800&display=swap');
 
 @import "tailwindcss";
 /* ==========================================
-   STAMPERS â€” ENTERPRISE DESIGN FOUNDATION
+   STAMPERS — ENTERPRISE DESIGN FOUNDATION
    ========================================== */
 
 :root {
@@ -132,7 +132,7 @@ img {
 }
 
 /* =========================================
-   STAMPERS â€” PREMIUM DARK DESIGN SYSTEM
+   STAMPERS — PREMIUM DARK DESIGN SYSTEM
    ========================================= */
 
 html {
@@ -1953,7 +1953,7 @@ body {
   }
 }
 /* =========================================================
-   STAMPERS 2.0 â€” HERO EXPERIENCE
+   STAMPERS 2.0 — HERO EXPERIENCE
    Scoped overrides: existing homepage functionality stays.
    ========================================================= */
 
@@ -2115,7 +2115,7 @@ body {
 
 
 /* =========================================================
-   STAMPERS 2.0 — PHASE 1: NEW HERO COMPOSITION
+   STAMPERS 2.0 � PHASE 1: NEW HERO COMPOSITION
    Centered editorial headline + wide featured experience
    ========================================================= */
 
@@ -2262,7 +2262,7 @@ body {
 }
 
 /* =========================================================
-   STAMPERS 2.0 — BLACK / WHITE / YELLOW DESIGN SYSTEM
+   STAMPERS 2.0 � BLACK / WHITE / YELLOW DESIGN SYSTEM
    Editorial, human-centred visual direction
    ========================================================= */
 
@@ -2305,7 +2305,7 @@ body {
   background: #e4b52f;
 }
 
-/* HERO — KEEP THE CINEMATIC BLACK PHOTOGRAPHY */
+/* HERO � KEEP THE CINEMATIC BLACK PHOTOGRAPHY */
 .stampers-premium .sp-hero {
   background: #111111;
   color: #ffffff;
@@ -2531,7 +2531,7 @@ body {
 
 
 /* =========================================================
-   STAMPERS 2.0 — PHASE 2: EDITORIAL EVENTS EXPERIENCE
+   STAMPERS 2.0 � PHASE 2: EDITORIAL EVENTS EXPERIENCE
    ========================================================= */
 
 .stampers-premium .sp-events-section {
@@ -2770,7 +2770,7 @@ body {
 }
 
 /* =========================================
-   AXION RECAP — STAMPERS EDITORIAL EDITION
+   AXION RECAP � STAMPERS EDITORIAL EDITION
 ========================================= */
 
 .ax-page {
@@ -2813,7 +2813,7 @@ body {
   z-index: 100;
   width: min(1200px, calc(100% - 36px));
   min-height: 72px;
-  margin: 12px auto -96px;
+  margin: 12px auto 0;
   padding: 12px 20px;
   border: 1px solid rgba(25, 26, 53, .1);
   border-radius: 22px;
@@ -3108,7 +3108,7 @@ body {
   line-height: 1.9;
 }
 
-/* STATS — COLLECTIBLE STICKERS */
+/* STATS � COLLECTIBLE STICKERS */
 
 .ax-stats-grid {
   display: grid;
@@ -3694,7 +3694,7 @@ body {
     top: 7px;
     width: calc(100% - 20px);
     min-height: 62px;
-    margin: 7px auto -69px;
+    margin: 7px auto 0;
     padding: 9px 12px;
     border-radius: 17px;
   }
@@ -3824,7 +3824,7 @@ body {
 }
 
 /* =========================================================
-   AXION 2026 — PREMIUM NATIONAL HACKATHON RECAP
+   AXION 2026 � PREMIUM NATIONAL HACKATHON RECAP
    Scoped styles: .ax26
 ========================================================= */
 
@@ -5262,4 +5262,6 @@ body {
     transition-duration: .01ms !important;
   }
 }
+
+
 

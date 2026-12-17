@@ -1,0 +1,9 @@
+﻿export async function POST() {
+  return Response.json(
+    {
+      success: false,
+      message: "This Innovation API endpoint has not been implemented yet.",
+    },
+    { status: 501 }
+  );
+}

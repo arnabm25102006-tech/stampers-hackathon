@@ -61,7 +61,36 @@ export default function HomePage() {
     <main
       className={`${displayFont.variable} ${bodyFont.variable} min-h-screen overflow-hidden bg-[#F8F7F3] font-[var(--font-stampers-body)] text-[#17172B]`}
     >
+      <div className="h-20 md:h-24" aria-hidden="true" />
       <Navbar />
+
+      {/* JOIN THE QUIZ HIGHLIGHT */}
+      <div className="relative z-20 px-5 pt-5 md:px-10">
+        <Link
+          href="/innovation"
+          className="group mx-auto flex max-w-[1400px] items-center justify-between gap-4 overflow-hidden rounded-2xl border border-[#7954D9]/20 bg-[#211A38] px-5 py-4 text-white shadow-lg shadow-[#7954D9]/10 transition duration-300 hover:-translate-y-0.5 hover:shadow-xl md:rounded-3xl md:px-8 md:py-5"
+        >
+          <div className="flex min-w-0 items-center gap-4">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#EBC66F] text-[#211A38] md:h-12 md:w-12">
+              <Lightbulb size={23} />
+            </span>
+            <div className="min-w-0">
+              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#EBC66F]">
+                STAMPERS INNOVATION
+              </p>
+              <p className="mt-1 text-base font-extrabold tracking-tight md:text-xl">
+                JOIN THE QUIZ
+              </p>
+              <p className="mt-1 hidden text-xs text-white/60 sm:block">
+                Challenge your knowledge. Test your skills. Compete.
+              </p>
+            </div>
+          </div>
+          <span className="flex shrink-0 items-center gap-2 rounded-full bg-[#EBC66F] px-5 py-3 text-xs font-extrabold text-[#211A38] transition group-hover:bg-white md:text-sm">
+            PLAY NOW <ArrowUpRight size={17} />
+          </span>
+        </Link>
+      </div>
 
       {/* HERO */}
       <section className="relative overflow-hidden px-5 pb-16 pt-32 md:px-10 md:pb-24 md:pt-40">
@@ -1006,3 +1035,4 @@ export default function HomePage() {
     </main>
   );
 }
+

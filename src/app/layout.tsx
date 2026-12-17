@@ -30,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html data-scroll-behavior="smooth" lang="en">
       <head>
         <script
           async
@@ -47,3 +47,4 @@ export default function RootLayout({
     </html>
   );
 }
+
